@@ -1,0 +1,7 @@
+__pycache__/
+inputs/
+outputs/
+road_dataset/
+road_defects/
+material/
+*.pt
